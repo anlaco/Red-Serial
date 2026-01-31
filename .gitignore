@@ -1,0 +1,32 @@
+# Build output directories
+build/
+bin/
+
+# Build script executable
+rs-build
+
+# Red compiler and runtime (download separately)
+redc
+red-cli
+red-view
+libRedRT-defs.r
+libRedRT-extras.r
+libRedRT-include.red
+libRedRT.so
+libRedRT.dylib
+libRedRT.dll
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Debug files
+*.log
+*.dSYM/
